@@ -1,7 +1,7 @@
 ## 简介
 想要使用好 SpigotPie，了解它的相关用法便是至关重要的一部分。这里，我们将了解 SpigotPie 的基本注解的含义以及相关用途。
 
-### PieComponent
+### 1. PieComponent
 PieComponent 类似于 Spring Boot 的 Component，用于将一个类转化为一个 “实例”，或者，一个固定不变的对象。  
 通过这样，便可将 “一切” 都视为对象，从而进行更加高级的操作（比如注入接口等等）  
 通过给一个类加上[@PieComponent](https://github.com/jingwenMC/SpigotPie/blob/master/src/main/java/top/jingwenmc/spigotpie/common/instance/PieComponent.java)注解，便可以将一个类定义为一个存储于 SpigotPie 的对象，并由 SpigotPie 进行统一管理。  
